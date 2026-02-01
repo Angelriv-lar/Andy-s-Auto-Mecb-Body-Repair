@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andy's Auto Mechanic & Body Repair</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <section class="header" id="home">
+      <nav>
+        <a href="#home" class="brand">
+          <img src="images/logo.png" alt="Andy's Auto Shop Logo" />
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()" aria-hidden="true"></i>
+          <ul>
+            <li><a href="#home" onclick="hideMenu()">HOME</a></li>
+            <li><a href="#about" onclick="hideMenu()">ABOUT</a></li>
+            <li><a href="#services" onclick="hideMenu()">SERVICES</a></li>
+            <li><a href="#contact" onclick="hideMenu()">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showMenu()" aria-hidden="true"></i>
+      </nav>
+
+      <div class="text-box">
+        <h1>Andy's Auto Mechanic & Body Repair</h1>
+        <p>Local, reliable repairs you can trust — mechanical and body work done right.</p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="hero-btn">Get a Free Estimate</a>
+          <a href="#services" class="hero-btn hero-btn-outline">View Services</a>
+        </div>
+
+        <div class="hero-badges">
+          <span><i class="fa fa-check"></i> Honest Pricing</span>
+          <span><i class="fa fa-check"></i> Fast Turnaround</span>
+          <span><i class="fa fa-check"></i> Quality Parts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <p class="section-subtitle">
+          We’re a community-first shop focused on safe, dependable repairs and clean body work.
+        </p>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Our Promise</h3>
+            <p>
+              Clear communication, no surprise charges, and workmanship we stand behind. Whether it’s
+              routine maintenance or collision repair, we treat your vehicle like our own.
+            </p>
+            <ul class="bullets">
+              <li>Written estimates & repair explanations</li>
+              <li>Quality paint/body finishing</li>
+              <li>Diagnostics and mechanical repairs</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Hours</h3>
+            <div class="hours">
+              <div><span>Mon–Fri</span><span>8:00 AM – 5:00 PM</span></div>
+              <div><span>Saturday</span><span>8:00 AM – 3:00 PM</span></div>
+              <div><span>Sunday</span><span>Closed</span></div>
+            </div>
+
+            <h3 style="margin-top: 18px;">Quick Contact</h3>
+            <p class="muted">
+              Phone: <a href="tel:+15555555555">(323) 494-2042</a><br />
+              Email: <a href="mailto:service@andysautos.com">service@andysautos.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-subtitle">
+          Mechanical + body repair in one place. Here are some of our most popular services.
+        </p>
+
+        <div class="grid three">
+          <div class="service-card">
+            <i class="fa fa-wrench"></i>
+            <h3>Oil Change</h3>
+            <p>
+                <ul>
+                    <li>Oil Filter Servicing</li>
+                    <li>Change Engine Oil</li>
+                    <li>Check Cabin Filter</li>
+                    <li>Adjust Tire Pressure</li>
+                </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fa fa-car"></i>
+            <h3>Auto Body Repair</h3>
+            <p>
+                <ul>
+                    <li>Auto Collison Repairs</li>
+                    <li>Insurance Claims</li>
+                    <li>Dent Repairs</li>
+                    <li>Scratch Repairs</li>
+                    <li>Full Car Restoration</li>
+                    <li>Structural Damage Repair</li>
+                    <li>Auto Paint</li>
+
+                </ul>
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="fa fa-tachometer"></i>
+            <h3>Auto Mechanic Repair</h3>
+            <p>
+                <ul>
+                    <li>Electrical Diagnosis</li>
+                    <li>Regular Maintenance</li>
+                    <li>Brakes, Tune-Up</li>
+                    <li>Steering And Suspension Repair</li>
+                    <li>Battery, Electrical Repair, Engine Rep</li>
+                </ul>
+            </p>
+          </div>
+
+        <div class="cta-strip">
+          <div>
+            <h3>Need an estimate?</h3>
+            <p class="muted">Tell us what’s going on and we’ll get back to you fast.</p>
+          </div>
+          <a class="hero-btn" href="#contact">Request Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">
+          Call, email, or send us a message. We’ll respond as soon as we can.
+        </p>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Send a Message</h3>
+
+            <!--Need To Connect Backend -->
+            <form class="contact-form" onsubmit="return fakeSubmit(event)">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+
+              <label>
+                Phone or Email
+                <input
+                  type="text"
+                  name="contact"
+                  placeholder="(555) 555-5555 or you@email.com"
+                  required
+                />
+              </label>
+
+              <label>
+                Message
+                <textarea
+                  name="message"
+                  rows="5"
+                  placeholder="What do you need help with?"
+                  required
+                ></textarea>
+              </label>
+
+              <button type="submit" class="hero-btn">Send Message</button>
+              <p class="form-note muted small" id="formNote"></p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Shop Info</h3>
+            <p class="muted">
+              <strong>Address:</strong> 3029 Century Blvd, South Gate, CA 90280<br />
+              <strong>Phone:</strong> <a href="tel:+15555555555">(323) 494-2042</a><br />
+              <strong>Email:</strong> <a href="mailto:service@andysautos.com">service@andysautos.com</a>
+            </p>
+
+            <div class="map-wrap">
+              <iframe
+                title="Andy's Auto Mechanic & Body Repair Location"
+                src="https://www.google.com/maps?q=3029%20Century%20Blvd,%20South%20Gate,%20CA%2090280&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+
+            </div>
+
+            <div class="social">
+              <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+              <a href="#" aria-label="Google"><i class="fa fa-google"></i></a>
+            </div>
+            <p class="muted small">Update social links to your real pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Andy's Auto Mechanic & Body Repair. All rights reserved.</p>
+        <a href="#home" class="to-top">Back to top <i class="fa fa-arrow-up"></i></a>
+      </div>
+    </footer>
+
+    <!-- JS For Toggle Menu -->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+
+      // Simple front-end-only form message
+      function fakeSubmit(e) {
+        e.preventDefault();
+        var note = document.getElementById("formNote");
+        note.textContent =
+          "Thanks! Your message is ready to send — connect this form to a backend or Formspree to receive submissions.";
+        return false;
+      }
+
+      // Footer year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
